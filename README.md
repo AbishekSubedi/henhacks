@@ -1,88 +1,46 @@
-# Business AI Platform
+# Business AI Platform (henhacks)
 
-A comprehensive solution for small businesses to leverage AI for insights and growth.
+A platform for small businesses to leverage AI for insights and growth, built during HenHacks.
 
 ## Features
 
-- User Authentication with Firebase
-- Business Management (Create, Read, Update, Delete)
-- AI-powered Business Insights using Gemini Pro
-- Modern UI with Material-UI
-- Real-time Data with Firebase Realtime Database
+- User authentication with Firebase
+- Business management (create, read, update, delete)
+- AI-powered business insights using Gemini Pro
+- Material-UI interface
+- Real-time data with Firebase Realtime Database
+
+## Project structure
+
+```text
+frontend/   React frontend
+backend/    Node backend (Gemini API integration)
+```
 
 ## Prerequisites
 
-- Node.js (v18 or higher)
-- npm or yarn
-- Firebase Account
-- Google Cloud Account (for Gemini Pro API)
+- Node.js v18 or higher, npm or yarn
+- A Firebase project (Authentication + Realtime Database enabled)
+- A Google Cloud / Gemini Pro API key
 
 ## Setup
 
-1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd business-ai-platform
-```
-
-2. Install dependencies:
-```bash
+git clone https://github.com/AbishekSubedi/henhacks.git
+cd henhacks
 npm run install-deps
 ```
 
-3. Configure environment variables:
+Then configure environment variables:
 
-Frontend (.env):
-- Copy `frontend/.env.example` to `frontend/.env`
-- Fill in your Firebase configuration values
-
-Backend (.env):
-- Copy `backend/.env.example` to `backend/.env`
-- Set your PORT and GEMINI_API_KEY
-
-4. Set up Firebase:
-- Create a new Firebase project
-- Enable Authentication and Realtime Database
-- Download your service account key and save it as `backend/config/firebase-service-account.json`
+- Frontend: copy `frontend/.env.example` to `frontend/.env` and fill in your Firebase configuration.
+- Backend: copy `backend/.env.example` to `backend/.env` and set `PORT` and `GEMINI_API_KEY`.
+- Save your Firebase service-account key as `backend/config/firebase-service-account.json`. Keep it out of version control.
 
 ## Development
 
-Start both frontend and backend in development mode:
 ```bash
 npm run dev
 ```
 
-The frontend will be available at `http://localhost:5174` and the backend at `http://localhost:5001`.
-
-## Project Structure
-
-```
-business-ai-platform/
-├── frontend/                 # React frontend application
-│   ├── src/
-│   │   ├── components/      # React components
-│   │   ├── config/         # Firebase configuration
-│   │   └── ...
-│   └── .env                # Frontend environment variables
-├── backend/                 # Express backend server
-│   ├── routes/             # API routes
-│   ├── config/             # Backend configuration
-│   └── .env               # Backend environment variables
-└── package.json           # Root package.json
-```
-
-## Security
-
-- All sensitive information (API keys, tokens) should be stored in environment variables
-- The `.env` files and `firebase-service-account.json` are git-ignored for security
-- Make sure to never commit sensitive information to the repository
-
-## Contributing
-
-1. Create a new branch for your feature
-2. Make your changes
-3. Submit a pull request
-
-## License
-
-MIT 
+Starts both frontend and backend in development mode.
